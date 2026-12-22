@@ -2,13 +2,6 @@ require 'colorize'
 
 puts "Made by sa94jad".red
 
-print("Name:  ")
-x = gets.chomp
-
-puts "Welcome! #{x}!"
-
-File.write("data.txt" , x)
-
 def cl()
 	print("number1: ")
 	t = gets.to_i
